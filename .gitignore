@@ -1,0 +1,11 @@
+
+# Original ALFALFA catalogue - never upload
+data/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
